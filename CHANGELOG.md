@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.2] - 2026-12-18
+
+### Security
+
+- Upgrade locked dependencies with fixable advisories (anyio, certifi, cryptography, filelock, idna, mcp, msgpack, pip, pydantic-settings, pyjwt, pytest, python-multipart, starlette, urllib3); require `mcp>=1.30.0,<2`
+
+### Fixed
+
+- Point the CI include at the renamed `genealogy-mcp/ci` templates project
+
 ## [3.0.1] - 2026-05-25
 
 ### Changed
